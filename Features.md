@@ -9,7 +9,7 @@ This crate/project is currently in a very early state. This page documents what 
 * [x] Data structures for depth-first traversal of tree structures with an accumulator (similar to `fold` for iterators). Basis for computing poses of joints. Agnostic of numerical frameworks and joint types (and the notion of kinematics as such).
 * [ ] Support functions for mapping from (possibly flat) file formats to a tree structures.  
 * [ ] light-weight abstraction layer for coordinate frame transformations
-* [ ] Sequential preprocessing and potential parallel computation.
+* [ ] Sequential pre-processing and (potentially) parallel computation.
 
 
 ## MVP
