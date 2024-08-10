@@ -1,5 +1,3 @@
-# Features
-
 > **Warning**: WIP
 
 This crate/project is currently in a very early state. This page documents what is already implements, which are the next immediate steps, and which features are desired in the future
